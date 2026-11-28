@@ -1,0 +1,6 @@
+package farmacia.modelo;
+
+public enum Permissao {
+    CONSULTAR_MEDICAMENTOS, GERENCIAR_ESTOQUE, REGISTRAR_VENDAS,
+    CONSULTAR_VENDAS, GERENCIAR_USUARIOS
+}
